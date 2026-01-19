@@ -1,0 +1,22 @@
+export interface Service {
+  id: string;
+  title: string;
+  description: string;
+  category: string;
+  duration: string;
+  icon: string;
+  features: string[];
+}
+
+export interface Message {
+  id: string;
+  role: 'user' | 'model';
+  text: string;
+  timestamp: Date;
+}
+
+export interface ChatState {
+  isOpen: boolean;
+  messages: Message[];
+  isLoading: boolean;
+}
